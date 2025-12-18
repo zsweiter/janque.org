@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@import "tailwindcss/theme" layer(theme);
+@plugin "@tailwindcss/typography";
+
+@theme {
+    --color-primary-50: #f4f7f4;
+    --color-primary-100: #e3ebe3;
+    --color-primary-200: #c6dbc6;
+    --color-primary-300: #9bc29b;
+    --color-primary-400: #6ca36c;
+    --color-primary-500: #4a854a;
+    --color-primary-600: #386938;
+    --color-primary-700: #2d542d;
+    --color-primary-800: #264326;
+    --color-primary-900: #203820;
+
+    --color-earth-50: #faf9f6;
+    --color-earth-100: #f3f1e9;
+    --color-earth-200: #e6e2d3;
+    --color-earth-300: #d4cbb3;
+    --color-earth-400: #beaf8d;
+    --color-earth-500: #a7926b;
+    --color-earth-600: #8c7654;
+    --color-earth-700: #705e45;
+    --color-earth-800: #5e4f3c;
+    --color-earth-900: #4d4234;
+
+    --font-sans: "Inter", sans-serif;
+    --font-serif: "Merriweather", serif;
+}
+@layer utilities {
+    .prose {
+        max-width: 110ch;
+    }
+}
+
+:root {
+    --font-family-sans: "Inter", sans-serif;
+    --font-family-serif: "Merriweather", serif;
+}
+
+body {
+    font-family: var(--font-family-sans);
+    background-color: var(--color-earth-50);
+    color: var(--color-primary-900);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-family-serif);
+}
+
+.parallax-container {
+    overflow-x: hidden;
+    overflow-y: auto;
+    perspective: 2px;
+    height: 100vh;
+}
+
+.parallax-layer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+
+.page-enter-active,
+.page-leave-active {
+    transition: 0.4s ease-in-out;
+    transition-property: transform, opacity;
+}
+.page-enter-from,
+.page-leave-to {
+    opacity: 0;
+    /* transform: rotate3d(1, 1, 1, 15deg); */
+}
+
+/* Estilo de scrollbar en navegadores basados en Webkit */
+::-webkit-scrollbar {
+    /* width: 4px; */
+}
+
+::-webkit-scrollbar-thumb {
+    /* background-color: #fff; */
+    /* border-radius: 4px; */
+}
+
+::-webkit-scrollbar-track {
+    /* background-color: #f0f0f0; */
+}
+
+/* Estilo de scrollbar en Firefox */
+/* html {
+    scrollbar-color: #fff #f0f0f0;
+} */
+html {
+    scrollbar-color: #d3d1cb rgba(0, 0, 0, 0);
+}

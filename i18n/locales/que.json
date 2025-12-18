@@ -1,0 +1,114 @@
+{
+    "menu": {
+        "home": "Qallariy",
+        "news": "Willaykuna",
+        "history": "Historia",
+        "about-us": "Ñuqanchikpi",
+        "blog": "Blog",
+        "gallery": "Photos",
+        "explore": "Tukuy",
+        "legal": "Yachay"
+    },
+    "search": {
+        "button": "Maskay",
+        "placeholder": "Maskay…",
+        "no-results": "Mana tarisqa",
+        "recent": "Cheqa Ñawpaqkuna",
+        "results": "Rikch'aykuna",
+        "clear": "Pichay"
+    },
+    "footer": {
+        "description": "Sumaq pachamanta willaykuna, Janquepi kawsaykuna. Sumaq wayra, ch'isi wayra, ch'isi intiraykita chinkaykuchkan."
+    },
+    "home": {
+        "seo": {
+            "title": "Tariypa Pachamama, Kawsay Cultura, Musquy Puriq - Janque",
+            "description": "Qhawariy Lungan Urquwan kawsay pacha. Rikch'ay sumaq kawsaykuna Janquepi."
+        },
+        "hero": {
+            "slides": [
+                { "line1": "Tariypa", "line2": "Pachamama" },
+                { "line1": "Kawsay", "line2": "Cultura" },
+                { "line1": "Musquy", "line2": "Puriq" }
+            ]
+        },
+        "experiences": [
+            {
+                "id": "trekking",
+                "title": "Puriy",
+                "description": "Ñawpaq ñankunata puriy, ayllukunatawan sumaq pachakunata tinkuchispa.",
+                "poster": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80"
+            },
+            {
+                "id": "archaeology",
+                "title": "Ñawpa ruraqkunap yachaynin",
+                "description": "Ñawpa llaqtakunata qhawariy, ñawpa taytakunap kawsayninta waqaychasqa.",
+                "poster": "https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=800&q=80"
+            },
+            {
+                "id": "gastronomy",
+                "title": "Mikhuy yachay",
+                "description": "Andespa mikhuykunata malliy, ñawpaq ruranakunawan rurasqa.",
+                "poster": "https://images.unsplash.com/photo-1504829857797-a602988d35f2?w=800&q=80"
+            }
+        ],
+        "history": {
+            "label": "Ñawpa Kawsay",
+            "title": "Cerro Lungan",
+            "description": "Ñawpa runakuna ninku, Lungan urquqa manam urqullachu, payqa apunchikmi. Pakasqa yachaykunatam waqaychan.",
+            "cta": "Qillqata ñawinchay"
+        },
+        "news_blog": {
+            "title": "Willaykuna",
+            "description": "Yachay imakuna pasachkan llaqtanchikpi.",
+            "label_news": "Willay",
+            "label_blog": "Qillqa",
+            "read_more": "Aswan ñawinchay"
+        },
+        "ecosystems": {
+            "title": "Kawsay Pacha",
+            "description": "Yura, uywa, runa, llapanchik kuska kawsanchik."
+        },
+        "newsletter": {
+            "title": "¿Munankichu puriyta?",
+            "description": "Qillqaykuy sutiykita willaykunata chaskinaykipaq.",
+            "placeholder": "Correo electrónico",
+            "button": "Qillqakuy"
+        }
+    },
+    "blog": {
+        "seo": {
+            "title": "Janquep Qillqakunapa - Ñawpa Kawsaykuna",
+            "description": "Janquep qillqakunapa willaykuna, ñawpa kawsaykuna."
+        }
+    },
+    "legal": {
+        "copyright": "Amaykuy kachkan.",
+        "cookie-policy": "Cookies Llakta",
+        "terms-of-service": "Servicio Yachay",
+        "privacy-policy": "Cuyaykuy"
+    },
+    "news": {
+        "seo": {
+            "title": "Janquep Willaykuna - Rikhuykuna y Ruraykuna",
+            "description": "Janquep willaykuna rikhuykuna, ruraykuna."
+        }
+    },
+    "history": {
+        "title": "Janque Llaqtap Ñawpa Kawsaynin",
+        "intro": "Qallariymanta kunankama: imayna llaqtanchik paqarirqa.",
+        "origins": {
+            "title": "Paqariynin",
+            "content": "Janque llaqtaqa manam huk punchawllapichu paqarirqa. Ñawpa pacha runakunaraq kaypi tiyarqaku. Kay allpaqa allinmi tarpunapaq, yakupas qayllallapi."
+        },
+        "colonial": {
+            "title": "Colonia Pacha",
+            "content": "1700 watakunapi, Janque hatun allin llaqta karqa. Chay pachamanta wakin wasikunaqa kunankama kanraqmi. Ñawpa iglesia, chaypi runakuna huñunakuq karqaku unay watakuna."
+        },
+        "modern": {
+            "title": "Kunan Pacha",
+            "content": "1950 watapi, carro ñan chayamurqa. Chaywanmi tukuy imaymana tikrakurqa. Achka runakuna hamurqaku. Chaypachami plaza ruwakurqa, escuelapas."
+        },
+        "conclusion": "Kunan, Janque ñawpa kawsayninta yuyarispa, hamuq pachata maskachkan."
+    }
+}

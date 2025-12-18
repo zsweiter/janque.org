@@ -1,0 +1,114 @@
+{
+    "menu": {
+        "home": "Inicio",
+        "news": "Noticias",
+        "history": "Historia",
+        "about-us": "Sobre nosotros",
+        "blog": "Blog",
+        "gallery": "Galería",
+        "explore": "Explorar",
+        "legal": "Legal"
+    },
+    "search": {
+        "button": "Buscar",
+        "placeholder": "Buscar…",
+        "no-results": "Sin resultados",
+        "recent": "Buscado recientemente",
+        "results": "Resultados",
+        "clear": "Limpiar"
+    },
+    "footer": {
+        "description": "Redescubre la maravilla de la naturaleza y lo mejor de Janque. Disfruta el aire fresco y puro. La suave brisa que trae el atardecer."
+    },
+    "home": {
+        "seo": {
+            "title": "Redescubre La Naturaleza, Vive La Cultura, Siente La Aventura - Janque",
+            "description": "Explora el Cerro Lungan y sus ecosistemas vivos. Descubre experiencias inolvidables en Janque."
+        },
+        "hero": {
+            "slides": [
+                { "line1": "Redescubre", "line2": "La Naturaleza" },
+                { "line1": "Vive", "line2": "La Cultura" },
+                { "line1": "Siente", "line2": "La Aventura" }
+            ]
+        },
+        "experiences": [
+            {
+                "id": "trekking",
+                "title": "Trekking",
+                "description": "Descubre los senderos antiguos que conectan comunidades y paisajes impresionantes.",
+                "poster": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80"
+            },
+            {
+                "id": "archaeology",
+                "title": "Arqueología",
+                "description": "Explora sitios arqueológicos que conservan la historia viva de nuestros ancestros.",
+                "poster": "https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=800&q=80"
+            },
+            {
+                "id": "gastronomy",
+                "title": "Gastronomía",
+                "description": "Saborea la cocina local elaborada con ingredientes andinos y recetas tradicionales.",
+                "poster": "https://images.unsplash.com/photo-1552332386-1634d96809cf?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            }
+        ],
+        "history": {
+            "label": "Nuestra Historia",
+            "title": "El misterioso Cerro Lungan",
+            "description": "Según los relatos de los antiguos, el Cerro Lungan no es solo una montaña, es un guardián. Sus laderas esconden secretos de civilizaciones pasadas y su cumbre toca el cielo con una reverencia silenciosa.",
+            "cta": "Leer la leyenda completa"
+        },
+        "news_blog": {
+            "title": "Actualidad y Relatos",
+            "description": "Mantente al día con las últimas noticias y descubre historias de nuestra comunidad.",
+            "label_news": "Noticias",
+            "label_blog": "Blog",
+            "read_more": "Leer más"
+        },
+        "ecosystems": {
+            "title": "Ecosistemas Vivos",
+            "description": "Donde la flora y fauna conviven en perfecta armonía."
+        },
+        "newsletter": {
+            "title": "¿Listo para la aventura?",
+            "description": "Suscríbete a nuestro boletín para recibir noticias sobre rutas, eventos y la magia de Janque directamente en tu correo.",
+            "placeholder": "Tu correo electrónico",
+            "button": "Suscribirse"
+        }
+    },
+    "blog": {
+        "seo": {
+            "title": "Blog de Janque - Historia y relatos",
+            "description": "Contenido del blog de Janque sobre historia y relatos."
+        }
+    },
+    "news": {
+        "seo": {
+            "title": "Noticias de Janque - Actualizaciones y eventos",
+            "description": "Mantente informado con las últimas noticias y eventos de Janque."
+        }
+    },
+    "legal": {
+        "copyright": "Todos los derechos reservados.",
+        "cookie-policy": "Política de cookies",
+        "terms-of-service": "Términos de servicio",
+        "privacy-policy": "Política de privacidad"
+    },
+    "history": {
+        "title": "Historia de Janque",
+        "intro": "Desde sus orígenes hasta la actualidad: un recorrido por los hitos que formaron nuestra identidad.",
+        "origins": {
+            "title": "Orígenes y Fundación",
+            "content": "Janque no nació en un día. Sus raíces se hunden en tiempos prehispánicos, cuando estas tierras eran lugar de paso y asentamiento de diversas culturas andinas. La riqueza del suelo y la cercanía al agua hicieron de este valle un lugar propicio para la agricultura y la vida comunitaria."
+        },
+        "colonial": {
+            "title": "La época colonial",
+            "content": "Durante el siglo XVII, Janque se consolidó como una estancia productiva importante en la región. De esta época datan algunas de las construcciones de adobe más antiguas que aún se conservan, aunque muchas han sido transformadas por el tiempo. La iglesia vieja, cuyos cimientos aún pueden vislumbrarse, fue el centro de la vida social durante más de dos siglos."
+        },
+        "modern": {
+            "title": "El siglo XX y la modernización",
+            "content": "La llegada del camino pavimentado en la década de 1950 marcó un antes y un después. Janque se abrió al comercio regional, y muchas familias llegaron buscando nuevas oportunidades. Fue en esta época cuando se trazó la plaza principal actual y se construyó la escuela primaria, instituciones que siguen siendo pilares de nuestra sociedad."
+        },
+        "conclusion": "Hoy, Janque busca equilibrar el respeto por su pasado con las necesidades del presente, manteniendo viva la llama de su identidad cultural mientras abraza el futuro."
+    }
+}

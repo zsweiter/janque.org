@@ -1,0 +1,114 @@
+{
+    "menu": {
+        "home": "Home",
+        "news": "News",
+        "history": "History",
+        "about-us": "About us",
+        "blog": "Blog",
+        "gallery": "Gallery",
+        "explore": "Explore",
+        "legal": "Legal"
+    },
+    "search": {
+        "button": "Search",
+        "placeholder": "Search…",
+        "no-results": "No results",
+        "recent": "Recently searched",
+        "results": "Results",
+        "clear": "Clear"
+    },
+    "footer": {
+        "description": "Rediscover the wonder of nature and the best of Janque. Enjoy the fresh and pure air. The gentle breeze that brings the sunset."
+    },
+    "home": {
+        "seo": {
+            "title": "Rediscover Nature, Experience Culture, Feel The Adventure - Janque",
+            "description": "Explore Cerro Lungan and its living ecosystems. Discover unforgettable experiences in Janque."
+        },
+        "hero": {
+            "slides": [
+                { "line1": "Rediscover", "line2": "Nature" },
+                { "line1": "Experience", "line2": "Culture" },
+                { "line1": "Feel", "line2": "The Adventure" }
+            ]
+        },
+        "experiences": [
+            {
+                "id": "trekking",
+                "title": "Trekking",
+                "description": "Discover ancient trails that connect communities and breathtaking landscapes.",
+                "poster": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80"
+            },
+            {
+                "id": "archaeology",
+                "title": "Archaeology",
+                "description": "Explore archaeological sites that preserve the living history of our ancestors.",
+                "poster": "https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=800&q=80"
+            },
+            {
+                "id": "gastronomy",
+                "title": "Gastronomy",
+                "description": "Taste local cuisine made with Andean ingredients and traditional recipes.",
+                "poster": "https://images.unsplash.com/photo-1504829857797-a602988d35f2?w=800&q=80"
+            }
+        ],
+        "history": {
+            "label": "Our History",
+            "title": "The Mysterious Cerro Lungan",
+            "description": "According to ancient tales, Cerro Lungan is not just a mountain, it is a guardian. Its slopes hide secrets of past civilizations and its summit touches the sky with silent reverence.",
+            "cta": "Read the full legend"
+        },
+        "news_blog": {
+            "title": "News & Stories",
+            "description": "Stay up to date with the latest news and discover stories from our community.",
+            "label_news": "News",
+            "label_blog": "Blog",
+            "read_more": "Read more"
+        },
+        "ecosystems": {
+            "title": "Living Ecosystems",
+            "description": "Where flora and fauna coexist in perfect harmony."
+        },
+        "newsletter": {
+            "title": "Ready for the adventure?",
+            "description": "Subscribe to our newsletter to receive news about routes, events, and the magic of Janque directly in your email.",
+            "placeholder": "Your email",
+            "button": "Subscribe"
+        }
+    },
+    "blog": {
+        "seo": {
+            "title": "Blog of Janque - History and Stories",
+            "description": "Content of Janque's blog about history and stories."
+        }
+    },
+    "legal": {
+        "copyright": "All rights reserved.",
+        "cookie-policy": "Cookie Policy",
+        "terms-of-service": "Terms of Service",
+        "privacy-policy": "Privacy Policy"
+    },
+    "news": {
+        "seo": {
+            "title": "News of Janque - Updates and Events",
+            "description": "Stay informed with the latest news and events from Janque."
+        }
+    },
+    "history": {
+        "title": "History of Janque",
+        "intro": "From its origins to the present: a journey through the milestones that formed our identity.",
+        "origins": {
+            "title": "Origins and Foundation",
+            "content": "Janque was not born in a day. Its roots go deep into pre-Hispanic times, when these lands were a place of passage and settlement for various Andean cultures. The richness of the soil and the proximity to water made this valley a favorable place for agriculture and community life."
+        },
+        "colonial": {
+            "title": "The Colonial Era",
+            "content": "During the 17th century, Janque consolidated itself as an important productive estate in the region. Some of the oldest adobe constructions that are still preserved date from this period, although many have been transformed by time. The old church, whose foundations can still be glimpsed, was the center of social life for more than two centuries."
+        },
+        "modern": {
+            "title": "The 20th Century and Modernization",
+            "content": "The arrival of the paved road in the 1950s marked a before and after. Janque opened up to regional trade, and many families arrived looking for new opportunities. It was at this time that the current main square was laid out and the primary school was built, institutions that remain pillars of our society."
+        },
+        "conclusion": "Today, Janque seeks to balance respect for its past with the needs of the present, keeping the flame of its cultural identity alive while embracing the future."
+    }
+}
